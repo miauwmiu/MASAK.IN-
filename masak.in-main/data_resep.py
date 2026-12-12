@@ -1,0 +1,190 @@
+PILIHAN_BAHAN = [
+    "kangkung", "bayam", "sawi", "wortel", "kol",
+    "buncis", "tomat", "kentang", "terong", "tauge",
+    "jagung", "daun bawang", "seledri",
+    "telur", "tahu", "tempe", "ayam",
+    "bawang putih", "bawang merah", "cabai",
+]
+
+BATAS_BAHAN_DIMILIKI = 20
+
+RESEP = [
+    {
+        "nama": "Tumis Kangkung Bawang Putih",
+        "waktu": "15 menit",
+        "porsi": "2 porsi",
+        "bahan": [
+            "Kangkung 1 ikat",
+            "Bawang putih 4 siung",
+            "Cabai merah 3 buah",
+        ],
+        "cara": [
+            "Petik kangkung, cuci bersih, lalu tiriskan.",
+            "Iris bawang putih dan cabai.",
+            "Tumis bawang putih dan cabai sampai harum.",
+            "Masukkan kangkung. Tambahkan saus tiram dan garam.",
+            "Aduk 2-3 menit dengan api besar, lalu angkat.",
+        ],
+    },
+    {
+        "nama": "Sup Ayam Sayur",
+        "waktu": "35 menit",
+        "porsi": "3 porsi",
+        "bahan": [
+            "Ayam 250 gram",
+            "Wortel 1 buah",
+            "Kentang 1 buah",
+            "Daun bawang 1 batang",
+            "Seledri 1 batang",
+            "Bawang putih 3 siung",
+        ],
+        "cara": [
+            "Rebus ayam dengan air sampai matang. Buang busanya.",
+            "Tumis bawang putih cincang, lalu masukkan ke rebusan.",
+            "Masukkan kentang dan wortel. Masak sekitar 15 menit.",
+            "Tambahkan garam, merica, daun bawang, dan seledri.",
+        ],
+    },
+    {
+        "nama": "Oseng Tahu Tempe",
+        "waktu": "20 menit",
+        "porsi": "2 porsi",
+        "bahan": [
+            "Tahu 4 potong",
+            "Tempe 1 papan",
+            "Bawang merah 3 siung",
+            "Bawang putih 2 siung",
+            "Cabai 4 buah",
+        ],
+        "cara": [
+            "Potong dadu tahu dan tempe, goreng sebentar, lalu tiriskan.",
+            "Tumis bawang merah, bawang putih, dan cabai sampai harum.",
+            "Masukkan tahu, tempe, kecap manis, dan sedikit air.",
+            "Masak sampai bumbu meresap.",
+        ],
+    },
+    {
+        "nama": "Tumis Buncis Telur",
+        "waktu": "15 menit",
+        "porsi": "2 porsi",
+        "bahan": [
+            "Buncis 200 gram",
+            "Telur 2 butir",
+            "Bawang putih 3 siung",
+            "Cabai merah 2 buah",
+        ],
+        "cara": [
+            "Potong buncis sekitar 3 cm.",
+            "Tumis bawang putih dan cabai.",
+            "Masukkan telur, lalu orak-arik.",
+            "Masukkan buncis, saus tiram, garam, dan sedikit air.",
+            "Masak sekitar 4 menit sampai buncis empuk.",
+        ],
+    },
+    {
+        "nama": "Capcay Sederhana",
+        "waktu": "25 menit",
+        "porsi": "3 porsi",
+        "bahan": [
+            "Wortel 1 buah",
+            "Kol 1/4 buah",
+            "Sawi hijau 1 ikat",
+            "Bawang putih 3 siung",
+            "Telur 1 butir",
+        ],
+        "cara": [
+            "Potong semua sayuran.",
+            "Tumis bawang putih, lalu masukkan telur dan orak-arik.",
+            "Masukkan wortel dan masak sekitar 3 menit.",
+            "Masukkan kol dan sawi.",
+            "Tambahkan air, saus tiram, dan garam.",
+            "Kentalkan dengan larutan maizena jika suka.",
+        ],
+    },
+    {
+        "nama": "Sayur Bayam Bening",
+        "waktu": "15 menit",
+        "porsi": "2 porsi",
+        "bahan": [
+            "Bayam 1 ikat",
+            "Jagung manis 1 bonggol",
+            "Bawang merah 3 siung",
+            "Bawang putih 2 siung",
+        ],
+        "cara": [
+            "Didihkan air bersama bawang yang sudah digeprek.",
+            "Masukkan jagung pipil dan masak sekitar 5 menit.",
+            "Tambahkan garam dan gula.",
+            "Masukkan bayam, masak sekitar 1 menit, lalu angkat.",
+        ],
+    },
+    {
+        "nama": "Orak-arik Telur Tomat",
+        "waktu": "10 menit",
+        "porsi": "1 porsi",
+        "bahan": [
+            "Telur 2 butir",
+            "Tomat 1 buah",
+            "Bawang merah 2 siung",
+            "Daun bawang 1 batang",
+        ],
+        "cara": [
+            "Kocok telur dengan sedikit garam.",
+            "Tumis bawang merah dan tomat sampai layu.",
+            "Tuang telur, aduk sampai matang.",
+            "Taburi daun bawang.",
+        ],
+    },
+    {
+        "nama": "Tumis Tauge Tahu",
+        "waktu": "15 menit",
+        "porsi": "2 porsi",
+        "bahan": [
+            "Tauge 150 gram",
+            "Tahu 3 potong",
+            "Bawang putih 2 siung",
+            "Cabai merah 2 buah",
+            "Daun bawang 1 batang",
+        ],
+        "cara": [
+            "Potong tahu berbentuk dadu, lalu goreng sebentar.",
+            "Tumis bawang putih dan cabai.",
+            "Masukkan tahu, tauge, saus tiram, dan garam.",
+            "Masak sekitar 2 menit, lalu taburi daun bawang.",
+        ],
+    },
+    {
+        "nama": "Terong Balado",
+        "waktu": "25 menit",
+        "porsi": "2 porsi",
+        "bahan": [
+            "Terong ungu 2 buah",
+            "Cabai merah 6 buah",
+            "Tomat 1 buah",
+            "Bawang merah 3 siung",
+            "Bawang putih 2 siung",
+        ],
+        "cara": [
+            "Potong terong, lalu goreng sampai kecokelatan.",
+            "Haluskan cabai, bawang merah, bawang putih, dan tomat.",
+            "Tumis sambal sampai matang, lalu tambahkan garam dan gula.",
+            "Masukkan terong dan aduk rata.",
+        ],
+    },
+    {
+        "nama": "Dadar Sayur Kol Wortel",
+        "waktu": "10 menit",
+        "porsi": "1 porsi",
+        "bahan": [
+            "Telur 2 butir",
+            "Kol 1 genggam",
+            "Wortel 1/2 buah",
+            "Daun bawang 1 batang",
+        ],
+        "cara": [
+            "Parut wortel. Iris tipis kol dan daun bawang.",
+            "Campur sayuran dengan telur dan garam.",
+            "Goreng sekitar 2-3 menit pada tiap sisi.",
+        ],
+    },
+]
